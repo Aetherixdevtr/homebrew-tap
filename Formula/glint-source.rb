@@ -2,8 +2,8 @@ class GlintSource < Formula
   desc "AI quota and agent activity for the macOS notch"
   homepage "https://github.com/Aetherixdevtr/Glint"
   url "https://github.com/Aetherixdevtr/Glint.git",
-      tag: "v0.2.1",
-      revision: "18c389e10db2ea5d9fb8049829543c4cae4142b7"
+      tag: "v0.2.2",
+      revision: "37e64782af5ab46c2b8462c356fa973b94297700"
   license "MIT"
 
   depends_on macos: :sonoma

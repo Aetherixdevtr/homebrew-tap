@@ -1,6 +1,6 @@
 cask "glint" do
-  version "0.2.1"
-  sha256 "623b362b684ed618b327707651f55ebc0f1abee071fe64acd7e455ee2b884d2d"
+  version "0.2.2"
+  sha256 "7fa5078e02a5d716cf1802057088737b14e8799c59554f56e254962885fc6bb6"
 
   url "https://github.com/Aetherixdevtr/Glint/releases/download/v#{version}/Glint-#{version}.zip"
   name "Glint"
